@@ -4,7 +4,29 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" type="image/png" href="logos/favicon.png">
-<title>Yiğit Bilge Atalar — Özgeçmiş</title>
+<meta name="description" content="Yiğit Bilge Atalar (ataby, shast76) — sistemler ve yazılım geliştirici. Baldic OS, Baldic Dream2Distro, Baldic Download Manager, Ataby Kinext ve ataby Upscaler projeleri.">
+<meta name="author" content="Yiğit Bilge Atalar">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://ataby.info/">
+<link rel="alternate" hreflang="tr" href="https://ataby.info/">
+<link rel="alternate" hreflang="en" href="https://ataby.info/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="ataby — Yiğit Bilge Atalar">
+<meta property="og:site_name" content="ataby">
+<meta property="og:description" content="Baldic OS, Dream2Distro, Baldic DM, Ataby Kinext ve ataby Upscaler'ı geliştiren sistemler ve yazılım geliştirici.">
+<meta property="og:url" content="https://ataby.info/">
+<meta property="og:image" content="https://ataby.info/logos/balby_logo.png">
+<meta property="og:locale" content="tr_TR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a0b0e">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"ataby","alternateName":["Ataby","ataby.info"],"url":"https://ataby.info/"}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Yiğit Bilge Atalar","alternateName":["ataby","Ataby","shast76","ShadowStrike"],"url":"https://ataby.info/","image":"https://ataby.info/logos/balby_logo.png","jobTitle":"Sistemler ve yazılım geliştirici","sameAs":["https://github.com/shast76"],"knowsAbout":["Linux","C++","Python","JavaScript","WebGL","Qt"],
+"owns":[{"@type":"SoftwareApplication","name":"Baldic OS","url":"https://github.com/shast76/Baldic-OS","operatingSystem":"Linux"},{"@type":"SoftwareApplication","name":"Baldic Dream2Distro","url":"https://github.com/shast76/Baldic-Dream2Distro","operatingSystem":"Windows, Linux"},{"@type":"SoftwareApplication","name":"Baldic Download Manager","url":"https://github.com/shast76/Baldic-Download-Manager-BDM-","operatingSystem":"Windows, Linux"},{"@type":"SoftwareApplication","name":"Ataby Kinext","url":"https://github.com/shast76/Ataby-Kinext","operatingSystem":"Windows"},{"@type":"WebApplication","name":"ataby Upscaler","url":"https://upscaler.ataby.info"}]}
+</script>
+<title>ataby — Yiğit Bilge Atalar</title>
 <style>
 :root{--bg:#0b0d10;--card:#14171c;--line:#252a33;--tx:#e8ebf0;--mut:#8f98a6;--acc:#ee8206;--acc2:#ffb35c;--r:18px}
 *{box-sizing:border-box;margin:0}
@@ -270,7 +292,7 @@ addEventListener('scroll',()=>{let cur='';document.querySelectorAll('section').f
 // dil
 const L=document.getElementById('lang'),els=[...document.querySelectorAll('[data-en]')];
 els.forEach(e=>e.dataset.tr=e.innerHTML);
-function setLang(l,anim){const go=()=>{els.forEach(e=>e.innerHTML=l==='en'?e.dataset.en:e.dataset.tr);document.documentElement.lang=l;L.textContent=l==='en'?'TR':'EN';document.title=l==='en'?'Yiğit Bilge Atalar — Résumé':'Yiğit Bilge Atalar — Özgeçmiş';document.body.classList.remove('swap')};
+function setLang(l,anim){const go=()=>{els.forEach(e=>e.innerHTML=l==='en'?e.dataset.en:e.dataset.tr);document.documentElement.lang=l;L.textContent=l==='en'?'TR':'EN';document.title=l==='en'?'ataby — Yiğit Bilge Atalar':'ataby — Yiğit Bilge Atalar';document.body.classList.remove('swap')};
   try{localStorage.setItem('lang',l)}catch(e){}
   if(anim){document.body.classList.add('swap');setTimeout(go,200)}else go()}
 L.onclick=()=>setLang(document.documentElement.lang==='en'?'tr':'en',true);
