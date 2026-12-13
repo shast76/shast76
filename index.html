@@ -24,7 +24,7 @@
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Yiğit Bilge Atalar","alternateName":["ataby","Ataby","shast76","BalBy Industries"],"url":"https://ataby.info/","description":"En son proje: Ataby Kinext 1.5.2 (Kasım 2026)","image":"https://ataby.info/logos/balby_logo.png","jobTitle":"Ürün ve etkileşim tasarımcısı","sameAs":["https://github.com/shast76","https://shast76.itch.io","https://www.youtube.com/@BalByIndustries"],"knowsAbout":["Endüstriyel tasarım","Etkileşim tasarımı","UI/UX","Marka tasarımı","Prototipleme","Linux"],
-"owns":[{"@type":"SoftwareApplication","name":"Baldic OS","datePublished":"2026-09-13","url":"https://github.com/shast76/Baldic-OS","operatingSystem":"Linux"},{"@type":"SoftwareApplication","name":"Baldic Dream2Distro","datePublished":"2026-11-14","url":"https://github.com/shast76/Baldic-Dream2Distro","operatingSystem":"Windows, Linux"},{"@type":"SoftwareApplication","name":"Baldic Download Manager","datePublished":"2026-11-11","url":"https://github.com/shast76/Baldic-Download-Manager-BDM-","operatingSystem":"Windows, Linux"},{"@type":"SoftwareApplication","name":"Ataby Kinext","datePublished":"2026-11-28","url":"https://github.com/shast76/Ataby-Kinext","operatingSystem":"Windows"},{"@type":"SoftwareApplication","name":"ataby Upscaler","datePublished":"2026-10-11","url":"https://github.com/shast76/Ataby-Upscaler","operatingSystem":"Windows"}]}
+"owns":[{"@type":"SoftwareApplication","name":"Baldic OS","datePublished":"2026-09-13","url":"https://github.com/shast76/Baldic-OS","operatingSystem":"Linux"},{"@type":"SoftwareApplication","name":"Baldic Dream2Distro","datePublished":"2026-11-14","url":"https://github.com/shast76/Baldic-Dream2Distro","operatingSystem":"Windows, Linux"},{"@type":"SoftwareApplication","name":"Baldic Download Manager","datePublished":"2026-11-11","url":"https://github.com/shast76/Baldic-Download-Manager-BDM-","operatingSystem":"Windows, Linux"},{"@type":"SoftwareApplication","name":"Ataby Kinext","video":{"@type":"VideoObject","name":"Ataby Kinext Trailer","embedUrl":"https://www.youtube.com/embed/zsFcnj6fSKM","thumbnailUrl":"https://i.ytimg.com/vi/zsFcnj6fSKM/hqdefault.jpg","uploadDate":"2026-12-13","description":"Ataby Kinext official trailer"},"datePublished":"2026-11-28","url":"https://github.com/shast76/Ataby-Kinext","operatingSystem":"Windows"},{"@type":"SoftwareApplication","name":"ataby Upscaler","datePublished":"2026-10-11","url":"https://github.com/shast76/Ataby-Upscaler","operatingSystem":"Windows"}]}
 </script>
 <title>ataby — Yiğit Bilge Atalar</title>
 <style>
@@ -145,6 +145,10 @@ nav .wrap>ul{margin-left:auto}
 .body h3{flex-wrap:wrap}
 .role{font-size:13px;color:var(--acc2);margin:-6px 0 12px;flex:0!important;opacity:.85}
 .sk-box .tech{margin:0}
+.play{position:absolute;right:20px;bottom:20px;display:flex;align-items:center;gap:10px;padding:10px 16px 10px 10px;border:1px solid rgba(255,255,255,.18);border-radius:99px;background:rgba(10,11,14,.6);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);color:#fff;font:inherit;font-size:14px;cursor:pointer;transition:transform .15s,background-color .2s}
+.play:hover{background:rgba(238,130,6,.85)}.play:active{transform:scale(.94)}
+.play>span{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--acc);font-size:13px;padding-left:2px}
+.thumb iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 </style>
 </head>
 <body>
@@ -184,13 +188,13 @@ nav .wrap>ul{margin-left:auto}
   </div>
   <div class="grid">
     <article class="card feat rv" data-c="game desk">
-      <div class="thumb"><div class="sk"></div><img data-src="https://raw.githubusercontent.com/shast76/Ataby-Kinext/main/docs/images/bowling.png" alt="Kinext bowling"><img class="ok ov" src="logos/Kinext_logo.png" alt="Kinext logo"></div>
+      <div class="thumb"><div class="sk"></div><img data-src="https://raw.githubusercontent.com/shast76/Ataby-Kinext/main/docs/images/bowling.png" alt="Kinext bowling"><img class="ok ov" src="logos/Kinext_logo.png" alt="Kinext logo"><button class="play" data-yt="zsFcnj6fSKM" aria-label="Fragmanı oynat"><span>▶</span><b><span data-en="Watch trailer">Fragmanı izle</span></b></button></div>
       <div class="body">
         <h3>Ataby Kinext <span class="badge live"><span data-en="v1.5.2 released">v1.5.2 yayında</span></span> <span class="badge xbox"><span data-en="Coming soon to all game stores">Çok Yakında Tüm Oyun Mağazalarında</span></span></h3>
         <p><span data-en="Kinect Sports-style motion games with an ordinary webcam or phone camera. It tracks your whole body as a Kinect-like skeleton: bowling, table tennis (2 players), balloon pop and dodge. Shipped as a Windows installer; coming soon to all game stores, and a Raspberry Pi 5 console is on the roadmap.">Sıradan bir webcam ya da telefon kamerasıyla Kinect Sports tarzı hareket oyunları. Tüm vücudu takip edip Kinect benzeri bir iskelete çeviriyor; bowling, masa tenisi (2 oyunculu), balon patlatma ve kaçma oyunları. Windows kurulum paketiyle dağıtılıyor; çok yakında tüm oyun mağazalarında, Raspberry Pi 5 konsolu yol haritasında.</span></p>
         <p class="role"><span data-en="My role: idea, design &amp;amp; product decisions · Code: built with AI tools">Rolüm: fikir, tasarım ve ürün kararları · Kod: yapay zekâ araçlarıyla</span></p>
         <div class="tech"><span>C++</span><span>CMake</span><span>vcpkg</span><span data-en="&lt;span&gt;Pose estimation&lt;/span&gt;"><span>Poz tahmini</span></span><span>3D</span></div>
-        <div class="links"><a href="https://github.com/shast76/Ataby-Kinext" target="_blank" rel="noopener">Repo →</a><a href="https://github.com/shast76/Ataby-Kinext/releases/latest" target="_blank" rel="noopener"><span data-en="Download →">İndir →</span></a><a href="https://shast76.itch.io/ataby-kinext" target="_blank" rel="noopener">itch.io →</a></div>
+        <div class="links"><a href="https://github.com/shast76/Ataby-Kinext" target="_blank" rel="noopener">Repo →</a><a href="https://github.com/shast76/Ataby-Kinext/releases/latest" target="_blank" rel="noopener"><span data-en="Download →">İndir →</span></a><a href="https://shast76.itch.io/ataby-kinext" target="_blank" rel="noopener">itch.io →</a><a href="https://youtu.be/zsFcnj6fSKM" target="_blank" rel="noopener"><span data-en="Trailer →">Fragman →</span></a></div>
       </div>
     </article>
     <article class="card rv" data-c="sys">
@@ -284,6 +288,8 @@ document.querySelectorAll('img[data-src]').forEach(img=>{img.onload=()=>{img.cla
 // filtre
 document.querySelectorAll('.chip').forEach(c=>c.onclick=()=>{document.querySelectorAll('.chip').forEach(x=>x.classList.toggle('on',x===c));const f=c.dataset.f;
   document.querySelectorAll('.card').forEach(k=>{const show=f==='all'||k.dataset.c.includes(f);k.classList.toggle('hide',!show);k.classList.toggle('feat',show&&f==='all'&&k.dataset.c.startsWith('game desk'))})});
+// fragman
+document.querySelectorAll('.play').forEach(b=>b.onclick=()=>{const t=b.closest('.thumb');t.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+b.dataset.yt+'?autoplay=1&rel=0" title="Ataby Kinext Trailer" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>'});
 // aktif menü
 const links=[...document.querySelectorAll('nav ul a')];
 addEventListener('scroll',()=>{let cur='';document.querySelectorAll('section').forEach(s=>{if(scrollY>=s.offsetTop-120)cur=s.id});links.forEach(a=>a.classList.toggle('on',a.hash==='#'+cur))},{passive:true});
