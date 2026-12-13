@@ -3,22 +3,23 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preload" href="fonts/selawik-regular.woff" as="font" type="font/woff" crossorigin>
 <link rel="icon" type="image/png" href="logos/favicon.png">
-<meta name="description" content="Yiğit Bilge Atalar (ataby, shast76) — ürün ve etkileşim tasarımcısı. Baldic OS, Baldic Dream2Distro, Baldic Download Manager, Ataby Kinext ve ataby Upscaler projeleri.">
+<meta name="description" content="Yiğit Bilge Atalar (ataby, shast76): ürün ve etkileşim tasarımcısı. Baldic OS, Baldic Dream2Distro, Baldic Download Manager, Ataby Kinext ve ataby Upscaler projeleri.">
 <meta name="author" content="Yiğit Bilge Atalar">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://ataby.info/">
 <link rel="alternate" hreflang="tr" href="https://ataby.info/">
 <link rel="alternate" hreflang="en" href="https://ataby.info/">
 <meta property="og:type" content="profile">
-<meta property="og:title" content="ataby — Yiğit Bilge Atalar">
+<meta property="og:title" content="Yiğit Bilge Atalar, ataby">
 <meta property="og:site_name" content="ataby">
 <meta property="og:description" content="Baldic OS, Dream2Distro, Baldic DM, Ataby Kinext ve ataby Upscaler'ı geliştiren ürün ve etkileşim tasarımcısı.">
 <meta property="og:url" content="https://ataby.info/">
 <meta property="og:image" content="https://ataby.info/logos/balby_logo.png">
 <meta property="og:locale" content="tr_TR">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0a0b0e">
+<meta name="theme-color" content="#1e0d07">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebSite","name":"ataby","alternateName":["Ataby","ataby.info"],"url":"https://ataby.info/"}
 </script>
@@ -26,277 +27,237 @@
 {"@context":"https://schema.org","@type":"Person","name":"Yiğit Bilge Atalar","alternateName":["ataby","Ataby","shast76","BalBy Industries"],"url":"https://ataby.info/","description":"En son proje: Ataby Kinext 1.5.2 (Kasım 2026)","image":"https://ataby.info/logos/balby_logo.png","jobTitle":"Ürün ve etkileşim tasarımcısı","sameAs":["https://github.com/shast76","https://shast76.itch.io","https://www.youtube.com/@BalByIndustries"],"knowsAbout":["Endüstriyel tasarım","Etkileşim tasarımı","UI/UX","Marka tasarımı","Prototipleme","Linux"],
 "owns":[{"@type":"SoftwareApplication","name":"Baldic OS","softwareVersion":"1.2 Frosted","downloadUrl":"https://drive.google.com/file/d/1i2RXeyIXuUZ_0HFdhgpZYL94XsHK-hun/view?usp=sharing","datePublished":"2026-12-13","url":"https://github.com/shast76/Baldic-OS","operatingSystem":"Linux"},{"@type":"SoftwareApplication","name":"Baldic Dream2Distro","datePublished":"2026-11-14","url":"https://github.com/shast76/Baldic-Dream2Distro","operatingSystem":"Windows, Linux"},{"@type":"SoftwareApplication","name":"Baldic Download Manager","datePublished":"2026-11-11","url":"https://github.com/shast76/Baldic-Download-Manager-BDM-","operatingSystem":"Windows, Linux"},{"@type":"SoftwareApplication","name":"Ataby Kinext","video":{"@type":"VideoObject","name":"Ataby Kinext Trailer","embedUrl":"https://www.youtube.com/embed/zsFcnj6fSKM","thumbnailUrl":"https://i.ytimg.com/vi/zsFcnj6fSKM/hqdefault.jpg","uploadDate":"2026-12-13","description":"Ataby Kinext official trailer"},"datePublished":"2026-11-28","url":"https://github.com/shast76/Ataby-Kinext","operatingSystem":"Windows"},{"@type":"SoftwareApplication","name":"ataby Upscaler","datePublished":"2026-10-11","url":"https://github.com/shast76/Ataby-Upscaler","operatingSystem":"Windows"}]}
 </script>
-<title>ataby — Yiğit Bilge Atalar</title>
+<title>Yiğit Bilge Atalar, ataby</title>
 <style>
-:root{--bg:#0b0d10;--card:#14171c;--line:#252a33;--tx:#e8ebf0;--mut:#8f98a6;--acc:#ee8206;--acc2:#ffb35c;--r:18px}
+/* Hallmark · v2.0.0 · redesign · genre: editorial · theme: Formwork (dealt 1/3, seed portfolio-year-old-product-e353·01bb1fec·2026-12-13·r0) · font: Selawik (by request, self-hosted, OFL) · palette: BDM brown and orange (by request) · mood: cinematic (by request) · motion: by request · posture: restrained · shape: poster hero, then an index · hero: poster, ink plate over the Kinext screenshot in black and white · nav: ink bar, wordmark, four links, language switch · footer: ink band, links in a row · signature: the Kinext trailer cast in a plate · copy: owner's facts only */
+/* critique: one orange, square cast edges, hard ink shadows; the projects read as a site board, not a card grid */
+/* waive 38iii: release status sits beside a project name as a tag, not an accented word */
+/* waive 26b: the page has no disabled controls */
+@font-face{font-family:"Selawik";src:url(fonts/selawik-light.woff) format("woff");font-weight:300;font-display:swap}
+@font-face{font-family:"Selawik";src:url(fonts/selawik-regular.woff) format("woff");font-weight:400 500;font-display:swap}
+@font-face{font-family:"Selawik";src:url(fonts/selawik-bold.woff) format("woff");font-weight:600 700;font-display:swap}
+:root{
+ --color-paper:#1e0d07;--color-paper-2:#2a130a;--color-paper-3:#4a2414;
+ --color-plate:#3e180d;--color-plate-ink:#fff1e0;
+ --color-ink:#fff1e0;--color-ink-2:#f0d9c0;--color-muted:#c9a88c;
+ --color-rule:#4a2414;--color-shine:rgba(255,241,224,.35);--color-deep:#140804;
+ --color-accent:#ee8206;--color-accent-ink:#1e0d07;--color-focus:#ffb35c;--color-accent-deep:#b44900;
+ --color-glow:rgba(238,130,6,.28);--color-shadow:rgba(10,3,1,.6);--color-scrim-top:rgba(20,8,4,0);--color-scrim-bot:rgba(20,8,4,.92);
+ --color-scrim:oklch(18% 0.005 270 / .55);
+ --font-display:"Selawik","Segoe UI",ui-sans-serif,sans-serif;--font-body:"Selawik","Segoe UI",ui-sans-serif,sans-serif;--font-outlier:"Selawik","Segoe UI",ui-sans-serif,sans-serif;
+ --rule-hair:1px;--rule-bar:3px;--shadow-card:0 30px 80px -20px var(--color-shadow);--radius:14px;
+ --dur-micro:120ms;--ease-out:cubic-bezier(.2,.8,.2,1);
+}
 *{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--tx);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none}
-.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
-nav{position:sticky;top:0;z-index:10;background:rgba(11,13,16,.75);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
-nav .logo{font-weight:800;letter-spacing:-.02em}
-nav .logo{display:flex;align-items:center;gap:10px;transition:transform .15s}nav .logo:active{transform:scale(.95)}nav .logo img{height:30px;width:auto}nav .logo img+img{height:20px}
-nav ul{display:flex;gap:6px;list-style:none;padding:0}
-nav ul a{padding:7px 12px;border-radius:10px;color:var(--mut);font-size:14px;transition:color .2s,background-color .2s}
-nav ul a:hover,nav ul a.on{color:var(--tx);background:#1b1f26}
-header{padding:110px 0 80px;position:relative;overflow:hidden}
-header:before{content:"";position:absolute;inset:-30% -10% auto auto;width:620px;height:620px;background:radial-gradient(circle,rgba(238,130,6,.28),transparent 65%);pointer-events:none;animation:float 12s ease-in-out infinite}
-@keyframes float{50%{transform:translate(-60px,40px) scale(1.08)}}
-.tag{display:inline-block;padding:6px 12px;border:1px solid var(--line);border-radius:99px;font-size:13px;color:var(--mut);margin-bottom:22px}
-.tag i{display:inline-block;width:8px;height:8px;border-radius:50%;background:#3ddc84;margin-right:8px;animation:pulse 2s infinite}
-@keyframes pulse{50%{opacity:.35}}
-h1{font-size:clamp(40px,7vw,76px);line-height:1.02;letter-spacing:-.04em;font-weight:850}
-h1 span{background:linear-gradient(90deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
-.lead{max-width:640px;color:var(--mut);font-size:19px;margin:22px 0 34px}
-.btns{display:flex;gap:12px;flex-wrap:wrap}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:14px;font-weight:650;border:1px solid var(--line);background:var(--card);transition:transform .15s,background-color .2s,border-color .2s;cursor:pointer;user-select:none}
-.btn:hover{border-color:#3a414d;transform:translateY(-2px)}
-.btn:active{transform:scale(.96)}
-.btn.pri{background:var(--acc);border-color:var(--acc);color:#1a0b00}
-.btn.pri:hover{background:var(--acc2)}
-section{padding:80px 0;border-top:1px solid var(--line)}
-h2{font-size:34px;letter-spacing:-.03em;margin-bottom:8px}
-.sub{color:var(--mut);margin-bottom:36px}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:56px}
-.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
-.stat b{display:block;font-size:30px;letter-spacing:-.03em}
-.stat span{color:var(--mut);font-size:14px}
-.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
-.chip{padding:8px 15px;border-radius:99px;border:1px solid var(--line);background:transparent;color:var(--mut);font:inherit;font-size:14px;cursor:pointer;transition:transform .12s,background-color .2s,color .2s}
-.chip:active{transform:scale(.94)}
-.chip.on{background:var(--tx);color:var(--bg);border-color:var(--tx)}
-.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:transform .25s cubic-bezier(.2,.8,.2,1),border-color .25s,opacity .3s;will-change:transform}
-.card:hover{transform:translateY(-5px);border-color:#3a414d}
-.card.hide{display:none}
-.card.feat{grid-column:span 2}
-.thumb{aspect-ratio:16/8;background:linear-gradient(135deg,#1c2028,#12151a);position:relative;overflow:hidden;display:grid;place-items:center}
-.thumb img{width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .5s,transform .6s}
-.thumb img.ok{opacity:1}
-.card:hover .thumb img{transform:scale(1.04)}
-.thumb .sk{position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.05) 50%,transparent 70%);background-size:200% 100%;animation:sh 1.4s infinite}
-@keyframes sh{to{background-position:-200% 0}}
-.thumb.logo{background:#ee8206}
-.thumb.logo img{width:auto;height:auto;max-width:70%;max-height:72%;object-fit:contain;filter:drop-shadow(0 6px 14px rgba(0,0,0,.25))}
-.thumb img.ov{position:absolute;left:24px;bottom:20px;width:min(46%,380px);height:auto;object-fit:contain;filter:drop-shadow(0 4px 18px rgba(0,0,0,.9))}
-.card:hover .thumb img.ov{transform:none}
-.thumb .emo{font-size:64px;opacity:.9}
-.body{padding:22px;flex:1;display:flex;flex-direction:column}
-.body h3{font-size:21px;letter-spacing:-.02em;display:flex;align-items:center;gap:10px}
-.badge{font-size:11px;font-weight:700;padding:3px 8px;border-radius:6px;background:#1f242c;color:var(--mut);text-transform:uppercase;letter-spacing:.04em}
-.badge.live{background:rgba(61,220,132,.12);color:#3ddc84}
-.body p{color:var(--mut);margin:8px 0 16px;flex:1}
-.tech{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px}
-.tech span{font-size:12px;padding:4px 9px;border-radius:7px;background:#1b1f26;color:#c4cad3}
-.links{display:flex;gap:14px;font-size:14px;font-weight:600}
-.links a{color:var(--acc2);transition:opacity .2s}
-.links a:hover{opacity:.7}
-.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.sk-box{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px}
-.sk-box h4{margin-bottom:14px;font-size:15px;color:var(--acc2)}
-.bar{margin-bottom:12px;font-size:14px}
-.bar div{height:6px;border-radius:9px;background:#1f242c;margin-top:5px;overflow:hidden}
-.bar div i{display:block;height:100%;background:linear-gradient(90deg,var(--acc),var(--acc2));transform-origin:left;transform:scaleX(0);transition:transform 1.1s cubic-bezier(.2,.8,.2,1)}
-.in .bar div i{transform:scaleX(var(--v))}
-.tl{position:relative;padding-left:28px}
-.tl:before{content:"";position:absolute;left:6px;top:6px;bottom:6px;width:2px;background:var(--line)}
-.ti{position:relative;margin-bottom:30px}
-.ti:before{content:"";position:absolute;left:-28px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--acc)}
-.ti small{color:var(--acc2);font-weight:700}
-.ti h4{font-size:18px;margin:2px 0}
-.ti p{color:var(--mut)}
-.contact{text-align:center}
-.contact h2{font-size:clamp(32px,5vw,52px)}
-footer{padding:30px 0;color:var(--mut);font-size:13px;text-align:center;border-top:1px solid var(--line)}
-.rv{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s cubic-bezier(.2,.8,.2,1)}
-.rv.in{opacity:1;transform:none}
-@media(max-width:800px){.grid,.skills{grid-template-columns:1fr}.card.feat{grid-column:auto}.stats{grid-template-columns:repeat(2,1fr)}nav ul{display:none}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
-
-/* ---- Frosted Glass ---- */
-body{background:#0a0b0e}
-body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
- background:radial-gradient(40% 35% at 15% 20%,rgba(238,130,6,.30),transparent 70%),
- radial-gradient(35% 30% at 85% 35%,rgba(110,72,200,.25),transparent 70%),
- radial-gradient(40% 35% at 50% 90%,rgba(255,179,92,.18),transparent 70%)}
-body:after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.06;
- background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
-.stat,.card,.sk-box,.btn:not(.pri),nav,.chip{
- background:rgba(30,33,40,.55);
- backdrop-filter:blur(40px) saturate(120%);-webkit-backdrop-filter:blur(40px) saturate(120%);
- border:1px solid rgba(255,255,255,.09);
- box-shadow:0 8px 32px rgba(0,0,0,.3)}
-nav{border-width:0 0 1px;border-radius:0;box-shadow:none}
-.card:hover{border-color:rgba(255,255,255,.2)}
-.btn.pri{background:var(--acc);box-shadow:0 8px 26px rgba(238,130,6,.3)}
-.chip.on{background:rgba(255,255,255,.88);color:var(--bg)}
-.tech span{background:rgba(255,255,255,.07)}
-.thumb{background:rgba(0,0,0,.2)}
-section{border-top-color:rgba(255,255,255,.07)}
-.ti:before{background:#0a0b0e}
-.lang{margin-left:12px;padding:7px 12px;border-radius:10px;font:inherit;font-size:13px;font-weight:700;color:var(--tx);background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);cursor:pointer;transition:transform .12s,background-color .2s}
-.lang:hover{background:rgba(255,255,255,.14)}.lang:active{transform:scale(.92)}
-nav .wrap>ul{margin-left:auto}
+html{scroll-behavior:smooth;overflow-x:clip;scrollbar-color:var(--color-ink) var(--color-paper-2)}
+body{background:var(--color-paper);color:var(--color-ink-2);font:400 17px/1.5 var(--font-body);overflow-x:clip;position:relative;isolation:isolate}
+body:before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.07;mix-blend-mode:screen;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+::selection{background:color-mix(in oklab,var(--color-accent) 35%,transparent)}
+:focus-visible{outline:3px solid var(--color-focus);outline-offset:3px;transition:none}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 32px}
+h1,h2,h3{font-family:var(--font-display);font-weight:300;letter-spacing:-.02em;color:var(--color-ink);line-height:1.02;text-wrap:balance;overflow-wrap:break-word;min-width:0}
+/* nav */
+.top{position:fixed;left:0;right:0;top:0;z-index:20;background:linear-gradient(var(--color-deep),transparent);color:var(--color-plate-ink);}
+.top .wrap{display:flex;align-items:center;gap:24px;height:64px}
+.top .logo{display:flex;align-items:center;gap:8px}
+.top .logo img{height:28px;width:auto}.top .logo img+img{height:18px}
+.top ul{display:flex;gap:24px;list-style:none;padding:0;margin-left:auto}
+.top ul a{font-size:15px;font-weight:500;text-decoration:none;color:var(--color-plate-ink)}
+.top ul a:hover{color:var(--color-accent)}
+.lang{font:500 15px/1 var(--font-body);padding:12px 16px;border-radius:999px;background:var(--color-paper-3);color:var(--color-ink);border:0;cursor:pointer;transition:translate var(--dur-micro) var(--ease-out)}
+.lang:hover{background:var(--color-plate)}.lang:disabled{opacity:.5;cursor:default}.lang:active{translate:0 2px}
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:12px 32px;font:600 16px/1.6 var(--font-display);text-decoration:none;cursor:pointer;border:0}
+.btn--primary{background:var(--color-accent);color:var(--color-accent-ink);box-shadow:0 10px 30px -8px var(--color-glow);transition:translate var(--dur-micro) var(--ease-out),box-shadow var(--dur-micro) var(--ease-out)}
+.btn--primary:hover{background:color-mix(in oklab,var(--color-accent) 88%,white)}
+.btn--primary:active{translate:0 2px}
+.btn--secondary{background:transparent;color:var(--color-ink);border:1.5px solid var(--color-ink);transition:background-color var(--dur-micro) var(--ease-out)}
+.btn--secondary:hover{background:var(--color-plate)}
+.btn--secondary:active{box-shadow:inset 0 3px 5px color-mix(in oklab,var(--color-ink) 45%,transparent)}
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;padding:96px 0 64px;background:var(--color-paper-3) center/cover no-repeat;}
+.hero{overflow:hidden}.hero .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:sepia(.55) saturate(1.3) brightness(.6) contrast(1.1);animation:drift 24s ease-in-out infinite alternate}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,var(--color-scrim-top) 30%,var(--color-scrim-bot)),radial-gradient(60% 50% at 20% 90%,var(--color-glow),transparent 70%);pointer-events:none}
+.hero .wrap{position:relative;z-index:1;width:100%}.hero .plate{position:relative;max-width:820px;color:var(--color-plate-ink);padding:0}
+.hero h1{color:var(--color-plate-ink);font-size:clamp(56px,8vw,120px);line-height:1;word-break:keep-all;overflow-wrap:normal}
+.hero p{font-size:19px;margin:24px 0 32px;max-width:440px;color:var(--color-plate-ink)}
+.hero .acts{display:flex;gap:16px;flex-wrap:wrap}
+.hero .btn--secondary{background:transparent}
+/* sections */
+section{padding:112px 0}
+.head{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:32px;align-items:end;margin-bottom:48px}
+.head h2{font-size:clamp(44px,5.5vw,72px)}
+.head p{font-size:17px;color:var(--color-muted)}
+/* feature plate */
+.cast{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);background:var(--color-plate);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-card)}
+.reel{position:relative;aspect-ratio:16/9;overflow:hidden;background:var(--color-deep);}
+.reel img{width:100%;height:100%;object-fit:cover;display:block}
+.reel iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.btn--primary.play{position:absolute;left:24px;bottom:24px;z-index:2}
+.cast .txt{padding:40px;display:flex;flex-direction:column;gap:16px}
+.cast h3{font-weight:300;font-size:48px}
+.cast .meta{display:flex;flex-wrap:wrap;gap:8px 24px;font-size:15px;font-weight:500;color:var(--color-ink)}
+.cast .meta b{font:500 15px/1.5 var(--font-outlier);font-variant-numeric:tabular-nums}
+.links{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:auto;font-weight:500}
+.links a{color:var(--color-ink);text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px}
+.links a:hover{color:var(--color-accent)}
+/* board */
+.board{border-top:1px solid var(--color-rule)}
+.row{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,5fr) minmax(0,3fr);gap:32px;padding:32px 0;border-bottom:var(--rule-hair) solid var(--color-paper-3);align-items:start}
+.row h3{font-weight:400;font-size:36px}
+.row .tag{display:block;font-size:15px;font-weight:500;color:var(--color-ink);margin-top:8px}
+.row p{color:var(--color-ink-2)}
+.row .links{flex-direction:column;gap:8px;margin:0}
+/* figure */
+.figure{display:grid;grid-template-columns:auto minmax(0,1fr);gap:48px;align-items:center;background:radial-gradient(80% 120% at 0% 50%,var(--color-glow),transparent 60%),var(--color-plate);border-radius:var(--radius);box-shadow:var(--shadow-card);padding:48px 64px}
+.figure .n{font:300 clamp(160px,20vw,288px)/.9 var(--font-display);color:var(--color-accent);display:inline-block;font-variant-numeric:tabular-nums}
+.figure h3{font-size:44px;font-variant-numeric:tabular-nums}
+.figure p{margin:16px 0 24px;max-width:420px}
+/* band */
+.band{background:radial-gradient(70% 90% at 80% 20%,var(--color-glow),transparent 70%),var(--color-deep);color:var(--color-plate-ink);padding:112px 0}
+.band h2{font-weight:300;color:var(--color-accent);font-size:clamp(48px,7vw,96px);max-width:14ch}
+.split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;margin-top:64px;border-top:1px solid var(--color-rule)}
+.split div{padding-top:24px}
+.split h3{color:var(--color-ink);font-size:28px;margin-bottom:12px}
+.split p{color:var(--color-muted)}
+/* pour sequence */
+.pour{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:var(--rule-bar) solid var(--color-ink)}
+.pour li{list-style:none;padding:24px 24px 0 0}
+.pour li+li{padding-left:24px;border-left:var(--rule-hair) solid var(--color-paper-3)}
+.pour b{display:block;font:500 15px/1.5 var(--font-outlier);color:var(--color-ink);font-variant-numeric:tabular-nums}
+.pour h3{font-size:28px;margin:8px 0}
+ol.pour{padding:0}
+/* contact */
+.contact{background:radial-gradient(60% 80% at 50% 100%,var(--color-glow),transparent 70%),var(--color-paper-2)}
+.contact .acts{display:flex;gap:16px;flex-wrap:wrap}
+footer{background:var(--color-deep);color:var(--color-plate-ink);padding:32px 0;font-size:15px}
+footer .wrap{display:flex;gap:24px;flex-wrap:wrap;justify-content:space-between}
+footer a{color:var(--color-plate-ink)}
 [data-en]{transition:opacity .2s}.swap [data-en]{opacity:0}
-.latest{margin:-14px 0 26px;color:var(--mut);font-size:15px}.latest b{color:var(--acc2)}
-.badge.xbox{background:rgba(238,130,6,.16);color:var(--acc2)}
-.body h3{flex-wrap:wrap}
-.role{font-size:13px;color:var(--acc2);margin:-6px 0 12px;flex:0!important;opacity:.85}
-.sk-box .tech{margin:0}
-.play{position:absolute;right:20px;bottom:20px;display:flex;align-items:center;gap:10px;padding:10px 16px 10px 10px;border:1px solid rgba(255,255,255,.18);border-radius:99px;background:rgba(10,11,14,.6);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);color:#fff;font:inherit;font-size:14px;cursor:pointer;transition:transform .15s,background-color .2s}
-.play:hover{background:rgba(238,130,6,.85)}.play:active{transform:scale(.94)}
-.play>span{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--acc);font-size:13px;padding-left:2px}
-.thumb iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+@media(max-width:900px){.top ul{display:none}.top .lang{margin-left:auto}.hero .plate{padding:32px}.head,.cast,.row,.figure,.split{grid-template-columns:minmax(0,1fr)}.reel{border-right:0;border-bottom:var(--rule-bar) solid var(--color-ink)}.pour{grid-template-columns:repeat(2,minmax(0,1fr))}.pour li:nth-child(3){padding-left:0;border-left:0}.figure{padding:32px}}
+
+/* motion: the owner asked for it by name; transform and opacity only, all off under reduced motion */
+@keyframes drift{from{transform:scale(1.04) translate(0,0)}to{transform:scale(1.18) translate(-3%,-2%)}}
+@keyframes rise{from{opacity:0;transform:translateY(60%)}to{opacity:1;transform:none}}
+@keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.hero h1 .w{display:inline-block;overflow:hidden;vertical-align:bottom}
+.hero h1 .w>i{display:inline-block;font-style:normal;animation:rise .8s cubic-bezier(.2,.8,.2,1) both}
+.hero p,.hero .acts{animation:rise .8s .45s cubic-bezier(.2,.8,.2,1) both}
+.hero .plate{animation:rise .9s cubic-bezier(.2,.8,.2,1) both}
+.js .rv{opacity:0;transform:translateY(48px) scale(.98);transition:opacity 1.1s var(--ease-out),transform 1.1s var(--ease-out)}
+.js .rv.in{opacity:1;transform:none}
+.cast,.figure{transition:transform .25s var(--ease-out),box-shadow .25s var(--ease-out)}
+.cast:hover,.figure:hover{transform:translateY(-6px)}
+.reel img{transition:transform 1.2s var(--ease-out)}.cast:hover .reel img{transform:scale(1.06)}
+.row{position:relative;transition:transform .25s var(--ease-out)}
+.row:before{content:"";position:absolute;left:0;right:0;bottom:-1px;height:3px;background:var(--color-accent);transform:scaleX(0);transform-origin:left;transition:transform .5s var(--ease-out)}
+.row:hover{transform:translateX(8px)}.row:hover:before{transform:scaleX(1)}
+.row:hover h3{color:var(--color-accent)}
+.row h3{font-weight:400;transition:color .25s var(--ease-out)}
+.pour li{position:relative}
+.pour li:before{content:"";position:absolute;left:0;right:0;top:-3px;height:3px;background:var(--color-accent);transform:scaleX(0);transform-origin:left;transition:transform .7s var(--ease-out)}
+.pour.in li:before{transform:scaleX(1)}
+.pour.in li:nth-child(2):before{transition-delay:.25s}.pour.in li:nth-child(3):before{transition-delay:.5s}.pour.in li:nth-child(4):before{transition-delay:.75s}
+.ticker{overflow:hidden;background:var(--color-paper);border-block:1px solid var(--color-rule);padding:20px 0}
+.ticker div{display:flex;width:max-content;animation:slide 50s linear infinite}
+.ticker span{font:300 64px/1 var(--font-display);color:var(--color-ink);padding-right:48px;white-space:nowrap}
+.ticker span{color:transparent;-webkit-text-stroke:1.5px var(--color-muted)}.ticker span:nth-child(even){color:var(--color-accent);-webkit-text-stroke:0}
+.ticker:hover div{animation-play-state:paused}
+.btn--primary{position:relative;overflow:hidden}
+.btn--primary:after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 35%,var(--color-shine) 50%,transparent 65%);transform:translateX(-120%);transition:transform .6s var(--ease-out)}
+.btn--primary:hover:after{transform:translateX(120%)}
+@media(prefers-reduced-motion:reduce){.hero .bg,.ticker div{animation:none}.js .rv{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<nav><div class="wrap">
+<nav class="top" aria-label="Ana menü"><div class="wrap">
   <a class="logo" href="#top"><img src="logos/balby_mark.png" alt=""><img src="logos/balby_word.png" alt="BalBy"></a>
-  <ul><li><a href="#projeler"><span data-en="Projects">Projeler</span></a></li><li><a href="#yetenekler"><span data-en="Skills">Yetenekler</span></a></li><li><a href="#yolculuk"><span data-en="Journey">Yolculuk</span></a></li><li><a href="#iletisim"><span data-en="Contact">İletişim</span></a></li></ul>
+  <ul><li><a href="#son"><span data-en="Latest">Son iş</span></a></li><li><a href="#projeler"><span data-en="Projects">Projeler</span></a></li><li><a href="#yontem"><span data-en="Method">Yöntem</span></a></li><li><a href="#iletisim"><span data-en="Contact">İletişim</span></a></li></ul>
   <button class="lang" id="lang" aria-label="Dil / Language">EN</button>
 </div></nav>
 
-<header id="top"><div class="wrap">
-  <div class="tag rv"><span data-en="&lt;i&gt;&lt;/i&gt;Goal: Industrial Design at TU/e · Eindhoven"><i></i>Hedef: TU/e Endüstriyel Tasarım · Eindhoven</span></div>
-  <h1 class="rv">Yiğit Bilge Atalar<br><span data-en="&lt;span&gt;product &amp; interaction designer&lt;/span&gt;"><span>ürün & etkileşim tasarımcısı</span></span></h1>
-  <p class="lead rv"><span data-en="I turn ideas into working products. I design the concept, the experience, the interface and the brand; I build the code together with AI tools. From motion-controlled games to my own operating system, I love turning technology into something people actually want to use.">Fikirleri çalışan ürünlere dönüştürüyorum. Konsepti, deneyimi, arayüzü ve marka kimliğini ben tasarlıyorum; kodu yapay zekâ araçlarıyla birlikte geliştiriyorum. Hareketle oynanan oyunlardan kendi işletim sistemime kadar, teknolojiyi insanların gerçekten kullanmak isteyeceği bir şeye çevirmeyi seviyorum.</span></p>
-  <p class="latest rv"><span data-en="Latest project: &lt;b&gt;Ataby Kinext 1.5.2&lt;/b&gt; (November 2026)">En son proje: <b>Ataby Kinext 1.5.2</b> (Kasım 2026)</span></p>
-  <div class="btns rv">
-    <a class="btn pri" href="#projeler"><span data-en="See projects →">Projelere bak →</span></a>
-    <a class="btn" href="https://github.com/shast76" target="_blank" rel="noopener">GitHub</a>
-    <a class="btn" href="https://www.youtube.com/@BalByIndustries" target="_blank" rel="noopener">YouTube</a>
-  </div>
-  <div class="stats rv">
-    <div class="stat"><b data-n="10">0</b><span data-en="&lt;span&gt;GitHub repos&lt;/span&gt;"><span>GitHub reposu</span></span></div>
-    <div class="stat"><b data-n="6">0</b><span data-en="&lt;span&gt;open-source projects&lt;/span&gt;"><span>açık kaynak proje</span></span></div>
-    <div class="stat"><b data-n="3">0</b><span data-en="&lt;span&gt;platforms (Windows, Linux, Web)&lt;/span&gt;"><span>platform (Windows, Linux, Web)</span></span></div>
-    <div class="stat"><b data-n="1">0</b><span data-en="&lt;span&gt;own operating system&lt;/span&gt;"><span>kendi işletim sistemi</span></span></div>
-  </div>
-</div></header>
+<header class="hero" id="top">
+  <img class="bg" src="https://raw.githubusercontent.com/shast76/Ataby-Kinext/main/docs/images/bowling.png" alt="">
+  <div class="wrap"><div class="plate">
+    <h1><span data-en="&lt;span class=&quot;w&quot;&gt;&lt;i style=&quot;animation-delay:0.00s&quot;&gt;I&lt;/i&gt;&lt;/span&gt; &lt;span class=&quot;w&quot;&gt;&lt;i style=&quot;animation-delay:0.09s&quot;&gt;pour&lt;/i&gt;&lt;/span&gt; &lt;span class=&quot;w&quot;&gt;&lt;i style=&quot;animation-delay:0.18s&quot;&gt;ideas&lt;/i&gt;&lt;/span&gt; &lt;span class=&quot;w&quot;&gt;&lt;i style=&quot;animation-delay:0.27s&quot;&gt;into&lt;/i&gt;&lt;/span&gt; &lt;span class=&quot;w&quot;&gt;&lt;i style=&quot;animation-delay:0.36s&quot;&gt;products&lt;/i&gt;&lt;/span&gt;"><span class="w"><i style="animation-delay:0.00s">Fikirleri</i></span> <span class="w"><i style="animation-delay:0.09s">ürüne</i></span> <span class="w"><i style="animation-delay:0.18s">döküyorum</i></span></span></h1>
+    <p data-en="I’m Yiğit Bilge Atalar. My goal: Industrial Design at TU/e.">Ben Yiğit Bilge Atalar. Hedefim TU/e’de Endüstriyel Tasarım.</p>
+    <div class="acts"><a class="btn btn--primary" href="#projeler"><span data-en="See the work">Projelere bak</span></a><a class="btn btn--secondary" href="#son"><span data-en="Watch the trailer">Fragmanı izle</span></a></div>
+  </div></div>
+</header>
+<div class="ticker" aria-hidden="true"><div><span>Ataby Kinext</span><span>Baldic OS</span><span>Dream2Distro</span><span>Baldic DM</span><span>ataby Upscaler</span><span>BalBy</span><span>Ataby Kinext</span><span>Baldic OS</span><span>Dream2Distro</span><span>Baldic DM</span><span>ataby Upscaler</span><span>BalBy</span></div></div>
 
-<section id="projeler"><div class="wrap">
-  <h2 class="rv"><span data-en="Selected projects">Seçili projeler</span></h2>
-  <p class="sub rv"><span data-en="Compiled from my GitHub repositories.">GitHub'daki repolarımdan derlendi.</span></p>
-  <div class="filters rv">
-    <button class="chip on" data-f="all"><span data-en="All">Tümü</span></button>
-    <button class="chip" data-f="sys"><span data-en="System / OS">Sistem / OS</span></button>
-    <button class="chip" data-f="desk"><span data-en="Desktop">Masaüstü</span></button>
-    <button class="chip" data-f="web">Web</button>
-    <button class="chip" data-f="game"><span data-en="Games">Oyun</span></button>
-  </div>
-  <div class="grid">
-    <article class="card feat rv" data-c="game desk">
-      <div class="thumb"><div class="sk"></div><img data-src="https://raw.githubusercontent.com/shast76/Ataby-Kinext/main/docs/images/bowling.png" alt="Kinext bowling"><img class="ok ov" src="logos/Kinext_logo.png" alt="Kinext logo"><button class="play" data-yt="zsFcnj6fSKM" aria-label="Fragmanı oynat"><span>▶</span><b><span data-en="Watch trailer">Fragmanı izle</span></b></button></div>
-      <div class="body">
-        <h3>Ataby Kinext <span class="badge live"><span data-en="v1.5.2 released">v1.5.2 yayında</span></span> <span class="badge xbox"><span data-en="Coming soon to all game stores">Çok Yakında Tüm Oyun Mağazalarında</span></span></h3>
-        <p><span data-en="Kinect Sports-style motion games with an ordinary webcam or phone camera. It tracks your whole body as a Kinect-like skeleton: bowling, table tennis (2 players), balloon pop and dodge. Shipped as a Windows installer; coming soon to all game stores, and a Raspberry Pi 5 console is on the roadmap.">Sıradan bir webcam ya da telefon kamerasıyla Kinect Sports tarzı hareket oyunları. Tüm vücudu takip edip Kinect benzeri bir iskelete çeviriyor; bowling, masa tenisi (2 oyunculu), balon patlatma ve kaçma oyunları. Windows kurulum paketiyle dağıtılıyor; çok yakında tüm oyun mağazalarında, Raspberry Pi 5 konsolu yol haritasında.</span></p>
-        <p class="role"><span data-en="My role: idea, design &amp;amp; product decisions · Code: built with AI tools">Rolüm: fikir, tasarım ve ürün kararları · Kod: yapay zekâ araçlarıyla</span></p>
-        <div class="tech"><span>C++</span><span>CMake</span><span>vcpkg</span><span data-en="&lt;span&gt;Pose estimation&lt;/span&gt;"><span>Poz tahmini</span></span><span>3D</span></div>
-        <div class="links"><a href="https://github.com/shast76/Ataby-Kinext" target="_blank" rel="noopener">Repo →</a><a href="https://github.com/shast76/Ataby-Kinext/releases/latest" target="_blank" rel="noopener"><span data-en="Download →">İndir →</span></a><a href="https://shast76.itch.io/ataby-kinext" target="_blank" rel="noopener">itch.io →</a><a href="https://youtu.be/zsFcnj6fSKM" target="_blank" rel="noopener"><span data-en="Trailer →">Fragman →</span></a></div>
-      </div>
-    </article>
-    <article class="card rv" data-c="sys">
-      <div class="thumb logo"><img class="ok" src="logos/Baldic_OS_logo.png" alt="Baldic OS logo"></div>
-      <div class="body">
-        <h3>Baldic OS <span class="badge live"><span data-en="1.2 Frosted released">1.2 Frosted yayında</span></span></h3>
-        <p><span data-en="An independent Linux distribution based on Debian 13. Custom kernel patched with BinderFS/Ashmem, the MetroWiz desktop written in Qt6/QML, and the &lt;code&gt;baldic-cored&lt;/code&gt; daemon that manages Linux, Android and Windows apps.">Debian 13 tabanlı bağımsız Linux dağıtımı. BinderFS/Ashmem yamalı özel kernel, Qt6/QML ile yazılmış MetroWiz masaüstü ve Linux, Android ve Windows uygulamalarını yöneten <code>baldic-cored</code> servisi.</span></p>
-        <p class="role"><span data-en="My role: idea, design &amp;amp; product decisions · Code: built with AI tools">Rolüm: fikir, tasarım ve ürün kararları · Kod: yapay zekâ araçlarıyla</span></p>
-        <div class="tech"><span>Linux kernel</span><span>Qt6 / QML</span><span>Wayland</span><span>Debian</span></div>
-        <div class="links"><a href="https://github.com/shast76/Baldic-OS" target="_blank" rel="noopener">Repo →</a><a href="https://drive.google.com/file/d/1i2RXeyIXuUZ_0HFdhgpZYL94XsHK-hun/view?usp=sharing" target="_blank" rel="noopener"><span data-en="Download ISO →">ISO indir →</span></a></div>
-      </div>
-    </article>
-    <article class="card rv" data-c="sys desk">
-      <div class="thumb logo"><img class="ok" src="logos/D2D_logo.png" alt="Dream2Distro logo"></div>
-      <div class="body">
-        <h3>Baldic Dream2Distro <span class="badge">v1.5.2</span></h3>
-        <p><span data-en="A distro-building tool for Windows and Linux that repacks Debian live ISOs with your own kernel, apps, wallpapers and Plymouth, GRUB and SDDM themes. It compiles C++ projects inside the system and installs them as .deb packages.">Windows ve Linux'ta çalışan, Debian canlı ISO'larını kendi kernel, uygulama, duvar kağıdı, Plymouth, GRUB ve SDDM temalarıyla yeniden paketleyen dağıtım yapım aracı. C++ projelerini sistem içinde derleyip .deb olarak kuruyor.</span></p>
-        <p class="role"><span data-en="My role: idea, design &amp;amp; product decisions · Code: built with AI tools">Rolüm: fikir, tasarım ve ürün kararları · Kod: yapay zekâ araçlarıyla</span></p>
-        <div class="tech"><span>Python</span><span>GRUB / isolinux</span><span>KDE</span><span>ISO</span></div>
-        <div class="links"><a href="https://github.com/shast76/Baldic-Dream2Distro" target="_blank" rel="noopener">Repo →</a><a href="https://github.com/shast76/Baldic-Dream2Distro/releases/latest" target="_blank" rel="noopener"><span data-en="Download →">İndir →</span></a></div>
-      </div>
-    </article>
-    <article class="card rv" data-c="desk web">
-      <div class="thumb logo"><img class="ok" src="logos/BDM_logo.png" alt="BDM logo"></div>
-      <div class="body">
-        <h3>Baldic Download Manager <span class="badge">MIT</span></h3>
-        <p><span data-en="An open-source, IDM-style download manager with a Material 3 Expressive UI. Segmented downloads with up to 16 connections, resume, a Chrome extension, hundreds of sites via yt-dlp and format conversion with ffmpeg.">Material 3 Expressive arayüzlü, IDM tarzı açık kaynak indirme yöneticisi. 16 bağlantıya kadar bölümlü indirme, devam ettirme, Chrome eklentisi, yt-dlp ile yüzlerce site ve ffmpeg ile format dönüştürme.</span></p>
-        <p class="role"><span data-en="My role: idea, design &amp;amp; product decisions · Code: built with AI tools">Rolüm: fikir, tasarım ve ürün kararları · Kod: yapay zekâ araçlarıyla</span></p>
-        <div class="tech"><span>Python</span><span>Chrome Extension</span><span>yt-dlp</span><span>ffmpeg</span></div>
-        <div class="links"><a href="https://github.com/shast76/Baldic-Download-Manager-BDM-" target="_blank" rel="noopener">Repo →</a><a href="https://github.com/shast76/Baldic-Download-Manager-BDM-/releases/latest" target="_blank" rel="noopener"><span data-en="Download →">İndir →</span></a></div>
-      </div>
-    </article>
-    <article class="card rv" data-c="desk">
-      <div class="thumb"><div class="sk"></div><img data-src="https://github.com/user-attachments/assets/bbc94b78-10d3-4f01-aed3-3aa2172d4bb7" alt="ataby Upscaler"></div>
-      <div class="body">
-        <h3>ataby Upscaler <span class="badge"><span data-en="PC">PC</span></span></h3>
-        <p><span data-en="A Windows app that upscales videos to 1080p, 1440p and 4K on your own computer. Every frame is enlarged on the GPU with Catmull-Rom bicubic resampling and edge-preserving sharpening; audio is kept and nothing is uploaded.">Videoları kendi bilgisayarında 1080p, 1440p ve 4K'ya yükselten Windows uygulaması. Her kare GPU'da Catmull-Rom bikübik örnekleme ve kenar koruyan keskinleştirmeyle büyütülüyor; ses korunuyor, hiçbir şey yüklenmiyor.</span></p>
-        <p class="role"><span data-en="My role: idea, design &amp;amp; product decisions · Code: built with AI tools">Rolüm: fikir, tasarım ve ürün kararları · Kod: yapay zekâ araçlarıyla</span></p>
-        <div class="tech"><span>GPU</span><span>GLSL</span><span>Windows</span><span>Video</span></div>
-        <div class="links"><a href="https://github.com/shast76/Ataby-Upscaler" target="_blank" rel="noopener">Repo →</a><a href="https://github.com/shast76/Ataby-Upscaler/releases/latest" target="_blank" rel="noopener"><span data-en="Download →">İndir →</span></a></div>
-      </div>
-    </article>
-    
-    
-    
+<main>
+<section id="son"><div class="wrap">
+  <div class="rv head"><h2><span data-en="Latest pour: Ataby Kinext">Son döküm: Ataby Kinext</span></h2><p data-en="Kinect Sports-style motion games with nothing but a webcam.">Kinect Sports tarzı hareket oyunları, sadece bir webcam ile.</p></div>
+  <div class="rv cast">
+    <div class="reel"><img src="https://i.ytimg.com/vi/zsFcnj6fSKM/maxresdefault.jpg" alt="Ataby Kinext fragmanından bir kare"><button class="btn btn--primary play" data-yt="zsFcnj6fSKM"><span data-en="Play trailer">Fragmanı oynat</span></button></div>
+    <div class="txt">
+      <h3>Ataby Kinext</h3>
+      <div class="meta"><span><b>v1.5.2</b> <span data-en="released">yayında</span></span><span data-en="Coming soon to all game stores">Çok yakında tüm oyun mağazalarında</span></div>
+      <p data-en="It tracks the whole body as a Kinect-like skeleton: bowling, table tennis, balloon pop.">Tüm vücudu takip edip Kinect benzeri bir iskelete çeviriyor: bowling, masa tenisi, balon patlatma.</p>
+      <div class="links"><a href="https://github.com/shast76/Ataby-Kinext/releases/latest" target="_blank" rel="noopener"><span data-en="Download">İndir</span></a><a href="https://shast76.itch.io/ataby-kinext" target="_blank" rel="noopener"><span data-en="itch.io">itch.io</span></a><a href="https://github.com/shast76/Ataby-Kinext" target="_blank" rel="noopener"><span data-en="Repo">Repo</span></a></div>
+    </div>
   </div>
 </div></section>
 
-<section id="yetenekler"><div class="wrap">
-  <h2 class="rv"><span data-en="Skills">Yetenekler</span></h2>
-  <p class="sub rv"><span data-en="What I bring to a project.">Bir projeye kattıklarım.</span></p>
-  <div class="skills">
-    <div class="sk-box rv"><h4><span data-en="Design">Tasarım</span></h4><div class="tech"><span data-en="Product concept">Ürün konsepti</span><span data-en="Interaction design">Etkileşim tasarımı</span><span>UI / UX</span><span data-en="Branding &amp; logo">Marka & logo</span><span data-en="Visual identity">Görsel kimlik</span></div></div>
-    <div class="sk-box rv"><h4><span data-en="Prototyping">Prototipleme</span></h4><div class="tech"><span>Raspberry Pi</span><span>ESP32</span><span data-en="Webcam &amp; motion tracking">Webcam & hareket algılama</span><span data-en="Web prototypes">Web prototipleri</span><span data-en="AI-assisted development">Yapay zekâ destekli geliştirme</span></div></div>
-    <div class="sk-box rv"><h4><span data-en="Shipping">Ürün çıkarma</span></h4><div class="tech"><span data-en="Releases &amp; installers">Yayın & kurulum paketi</span><span>GitHub</span><span>itch.io</span><span data-en="Linux distribution">Linux dağıtımı</span><span data-en="Open source">Açık kaynak</span></div></div>
+<section><div class="wrap">
+  <div class="rv figure">
+    <div class="n">1</div>
+    <div>
+      <h3><span data-en="My own operating system: Baldic OS">Kendi işletim sistemim: Baldic OS</span></h3>
+      <p data-en="Built on Debian 13 with its own kernel and desktop. Version 1.2 Frosted is out.">Debian 13 tabanlı, kendi kernel’ı ve kendi masaüstüyle. Sürüm 1.2 Frosted yayında.</p>
+      <div class="links"><a href="https://drive.google.com/file/d/1i2RXeyIXuUZ_0HFdhgpZYL94XsHK-hun/view?usp=sharing" target="_blank" rel="noopener"><span data-en="Download ISO">ISO indir</span></a><a href="https://github.com/shast76/Baldic-OS" target="_blank" rel="noopener"><span data-en="Repo">Repo</span></a></div>
+    </div>
   </div>
 </div></section>
 
-<section id="yolculuk"><div class="wrap">
-  <h2 class="rv"><span data-en="Journey">Yolculuk</span></h2>
-  <p class="sub rv"><span data-en="What I shipped in 2026.">2026'daki üretim takvimi.</span></p>
-  <div class="tl">
-    <div class="ti rv"><span data-en="&lt;small&gt;September 2026&lt;/small&gt;"><small>Eylül 2026</small></span><h4>Baldic OS</h4><p><span data-en="Published the architecture and kernel work of my own Debian 13-based distro.">Debian 13 tabanlı kendi dağıtımımın mimarisini ve kernel çalışmasını yayınladım.</span></p></div>
-    <div class="ti rv"><span data-en="&lt;small&gt;October 2026&lt;/small&gt;"><small>Ekim 2026</small></span><h4>ataby Upscaler</h4><p><span data-en="Built the GPU-based 4K video upscaler for PC.">GPU tabanlı 4K video yükselticiyi bilgisayar için geliştirdim.</span></p></div>
-    <div class="ti rv"><span data-en="&lt;small&gt;November 2026&lt;/small&gt;"><small>Kasım 2026</small></span><h4>Baldic DM & Dream2Distro</h4><p><span data-en="Released the download manager and the distro-building tool as open source.">İndirme yöneticisini ve dağıtım yapım aracını açık kaynak olarak çıkardım.</span></p></div>
-    <div class="ti rv"><span data-en="&lt;small&gt;November 2026&lt;/small&gt;"><small>Kasım 2026</small></span><h4>Ataby Kinext 1.5.2</h4><p><span data-en="Released webcam motion games with a full installer.">Webcam ile hareket oyunlarını kurulum paketiyle yayınladım.</span></p></div>
-    <div class="ti rv"><span data-en="&lt;small&gt;Goal&lt;/small&gt;"><small>Hedef</small></span><h4>TU/e — <span data-en="Industrial Design">Endüstriyel Tasarım</span></h4><p><span data-en="I want to study Industrial Design at TU/e in Eindhoven.">Eindhoven'da TU/e Endüstriyel Tasarım okumak istiyorum.</span></p></div>
+<section id="projeler" style="padding-top:0"><div class="wrap">
+  <div class="rv head"><h2><span data-en="More work">Diğer işler</span></h2><p data-en="All of it open on GitHub.">Hepsi GitHub’da açık.</p></div>
+  <div class="rv board">
+   <article class="row"><div><h3>Baldic Dream2Distro</h3><span class="tag" data-en="v1.5.2, Windows and Linux">v1.5.2, Windows ve Linux</span></div><p data-en="A distro-building tool that repacks Debian live ISOs with your own kernel, apps and themes.">Debian canlı ISO’larını kendi kernel, uygulama ve temalarınla yeniden paketleyen dağıtım yapım aracı.</p><div class="links"><a href="https://github.com/shast76/Baldic-Dream2Distro" target="_blank" rel="noopener"><span data-en="Repo">Repo</span></a><a href="https://github.com/shast76/Baldic-Dream2Distro/releases/latest" target="_blank" rel="noopener"><span data-en="Download">İndir</span></a></div></article>
+   <article class="row"><div><h3>Baldic Download Manager</h3><span class="tag" data-en="MIT licensed, desktop">MIT lisanslı, masaüstü</span></div><p data-en="A download manager with a Material 3 interface, a Chrome extension and up to 16 connections per file.">Material 3 arayüzlü, Chrome eklentili, 16 bağlantıya kadar bölen indirme yöneticisi.</p><div class="links"><a href="https://github.com/shast76/Baldic-Download-Manager-BDM-" target="_blank" rel="noopener"><span data-en="Repo">Repo</span></a><a href="https://github.com/shast76/Baldic-Download-Manager-BDM-/releases/latest" target="_blank" rel="noopener"><span data-en="Download">İndir</span></a></div></article>
+   <article class="row"><div><h3>ataby Upscaler</h3><span class="tag" data-en="PC version">PC sürümü</span></div><p data-en="A Windows app that upscales videos to 1080p, 1440p and 4K on your own computer.">Videoları kendi bilgisayarında 1080p, 1440p ve 4K’ya yükselten Windows uygulaması.</p><div class="links"><a href="https://github.com/shast76/Ataby-Upscaler" target="_blank" rel="noopener"><span data-en="Repo">Repo</span></a><a href="https://github.com/shast76/Ataby-Upscaler/releases/latest" target="_blank" rel="noopener"><span data-en="Download">İndir</span></a></div></article>
   </div>
 </div></section>
 
-<section id="iletisim" class="contact"><div class="wrap">
-  <h2 class="rv"><span data-en="Let&#x27;s build something together.">Birlikte bir şey yapalım.</span></h2>
-  <p class="sub rv"><span data-en="Reach me on GitHub to talk about my projects.">Projelerim hakkında konuşmak için GitHub'dan ulaşabilirsin.</span></p>
-  <div class="btns rv" style="justify-content:center">
-    <a class="btn pri" href="https://github.com/shast76" target="_blank" rel="noopener">github.com/shast76</a>
-    <a class="btn" href="https://www.youtube.com/@BalByIndustries" target="_blank" rel="noopener">YouTube</a>
-    <a class="btn" href="https://ataby.info" target="_blank" rel="noopener">ataby.info</a>
+<section class="band" id="yontem"><div class="wrap">
+  <h2><span data-en="The idea and design are mine. The code is built with AI.">Fikir ve tasarım benden. Kod yapay zekâyla.</span></h2>
+  <div class="rv split">
+    <div><h3><span data-en="My part">Benim işim</span></h3><p data-en="The idea, product decisions, interface, brand and logo.">Fikir, ürün kararları, arayüz, marka ve logo.</p></div>
+    <div><h3><span data-en="The AI’s part">Yapay zekânın işi</span></h3><p data-en="Claude and I write the code; I decide what gets built and why.">Kodu Claude ile birlikte yazıyoruz; neyin neden yapıldığına ben karar veriyorum.</p></div>
   </div>
 </div></section>
 
-<footer>© 2026 Yiğit Bilge Atalar · ataby.info</footer>
+<section><div class="wrap">
+  <div class="rv head"><h2><span data-en="The pour sequence">Döküm sırası</span></h2></div>
+  <ol class="rv pour">
+    <li><b>2023</b><h3>Scratch</h3><p data-en="My first games, before AI.">İlk oyunlarım, yapay zekâdan önce.</p></li>
+    <li><b><span data-en="Sept 2026">Eylül 2026</span></b><h3>Baldic OS</h3><p data-en="My own Linux distribution.">Kendi Linux dağıtımım.</p></li>
+    <li><b><span data-en="Nov 2026">Kasım 2026</span></b><h3>Kinext</h3><p data-en="Motion games with a webcam.">Webcam ile hareket oyunları.</p></li>
+    <li><b><span data-en="Goal">Hedef</span></b><h3>TU/e</h3><p data-en="Industrial Design, Eindhoven.">Endüstriyel Tasarım, Eindhoven.</p></li>
+  </ol>
+</div></section>
+
+<section class="contact" id="iletisim"><div class="wrap">
+  <div class="rv head"><h2><span data-en="Let’s pour something together">Birlikte bir şey dökelim</span></h2><p data-en="Reach me on GitHub or YouTube.">Projelerim için GitHub ya da YouTube’dan yaz.</p></div>
+  <div class="acts"><a class="btn btn--primary" href="https://github.com/shast76" target="_blank" rel="noopener">GitHub</a><a class="btn btn--secondary" href="https://www.youtube.com/@BalByIndustries" target="_blank" rel="noopener">YouTube</a><a class="btn btn--secondary" href="https://shast76.itch.io/ataby-kinext" target="_blank" rel="noopener">itch.io</a></div>
+</div></section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Yiğit Bilge Atalar, ataby</span><span><span data-en="Background: a screen from Ataby Kinext">Arka plan: Ataby Kinext’ten bir ekran</span></span></div></footer>
 
 <script>
-// reveal + sayaçlar
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');
-  e.target.querySelectorAll('[data-n]').forEach(n=>{const t=+n.dataset.n,s=performance.now();(function f(now){const p=Math.min((now-s)/900,1);n.textContent=Math.round(t*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)})(s)});
-  io.unobserve(e.target)}),{threshold:.15});
-document.querySelectorAll('.rv').forEach(el=>io.observe(el));
-// görseller: skeleton -> fade-in
-document.querySelectorAll('img[data-src]').forEach(img=>{img.onload=()=>{img.classList.add('ok');img.previousElementSibling?.remove()};img.onerror=()=>{img.closest('.thumb').innerHTML='<span class="emo">🖼️</span>'};img.src=img.dataset.src});
-// filtre
-document.querySelectorAll('.chip').forEach(c=>c.onclick=()=>{document.querySelectorAll('.chip').forEach(x=>x.classList.toggle('on',x===c));const f=c.dataset.f;
-  document.querySelectorAll('.card').forEach(k=>{const show=f==='all'||k.dataset.c.includes(f);k.classList.toggle('hide',!show);k.classList.toggle('feat',show&&f==='all'&&k.dataset.c.startsWith('game desk'))})});
-// fragman
-document.querySelectorAll('.play').forEach(b=>b.onclick=()=>{const t=b.closest('.thumb');t.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+b.dataset.yt+'?autoplay=1&rel=0" title="Ataby Kinext Trailer" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>'});
-// aktif menü
-const links=[...document.querySelectorAll('nav ul a')];
-addEventListener('scroll',()=>{let cur='';document.querySelectorAll('section').forEach(s=>{if(scrollY>=s.offsetTop-120)cur=s.id});links.forEach(a=>a.classList.toggle('on',a.hash==='#'+cur))},{passive:true});
-// dil
+document.documentElement.classList.add("js");
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add("in");io.unobserve(e.target)}),{threshold:.2});
+document.querySelectorAll(".rv").forEach(el=>io.observe(el));
+const N=document.querySelector(".figure .n");if(N&&!matchMedia("(prefers-reduced-motion: reduce)").matches){N.style.transform="scale(.6)";N.style.opacity="0";N.style.transition="transform .9s cubic-bezier(.3,1.6,.5,1),opacity .4s";new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){N.style.transform="none";N.style.opacity="1";o.disconnect()}},{threshold:.5}).observe(N)}
+document.querySelectorAll('.play').forEach(b=>b.onclick=()=>{const t=b.closest('.reel');t.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+b.dataset.yt+'?autoplay=1&rel=0" title="Ataby Kinext Trailer" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>'});
+document.querySelectorAll('.hero .bg,.reel img').forEach(i=>i.onerror=()=>i.remove());
 const L=document.getElementById('lang'),els=[...document.querySelectorAll('[data-en]')];
 els.forEach(e=>e.dataset.tr=e.innerHTML);
-function setLang(l,anim){const go=()=>{els.forEach(e=>e.innerHTML=l==='en'?e.dataset.en:e.dataset.tr);document.documentElement.lang=l;L.textContent=l==='en'?'TR':'EN';document.title=l==='en'?'ataby — Yiğit Bilge Atalar':'ataby — Yiğit Bilge Atalar';document.body.classList.remove('swap')};
+function setLang(l,anim){const go=()=>{els.forEach(e=>e.innerHTML=l==='en'?e.dataset.en:e.dataset.tr);document.documentElement.lang=l;L.textContent=l==='en'?'TR':'EN';document.body.classList.remove('swap')};
   try{localStorage.setItem('lang',l)}catch(e){}
   if(anim){document.body.classList.add('swap');setTimeout(go,200)}else go()}
 L.onclick=()=>setLang(document.documentElement.lang==='en'?'tr':'en',true);
