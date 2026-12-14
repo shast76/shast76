@@ -190,6 +190,17 @@ a.tl{text-decoration:none;color:inherit}a.tl:hover{color:var(--color-accent)}
 .gal figure:hover img{transform:scale(1.04)}
 .gal figcaption{padding:12px 16px;font-size:14px;color:var(--color-muted)}
 .gal.logo figure{background:var(--color-accent);padding:48px;cursor:default}
+.eds{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.ed{display:flex;flex-direction:column;gap:12px;background:var(--color-plate);border-radius:var(--radius);padding:32px;transition:transform .3s var(--ease-out)}
+.ed:hover{transform:translateY(-4px)}
+.ed small{font-size:14px;color:var(--color-accent)}
+.ed h3{font-size:28px;font-weight:400}
+.ed p{color:var(--color-muted);flex:1}
+.ed .plat{font-size:14px;color:var(--color-ink-2)}
+.ed .btn{align-self:flex-start;margin-top:8px}
+.ed .soon{opacity:.55;cursor:default;pointer-events:none}
+.ed.pair{background:linear-gradient(var(--color-plate),var(--color-plate)) padding-box,linear-gradient(135deg,var(--color-accent),transparent 60%) border-box;border:1px solid transparent}
+@media(max-width:900px){.eds{grid-template-columns:minmax(0,1fr)}}
 .note{margin-top:8px;font-size:14px;color:var(--color-muted)}
 .role{margin-top:24px;padding:20px 24px;border-left:3px solid var(--color-accent);background:var(--color-paper-2);color:var(--color-ink-2)}
 .next{display:flex;justify-content:space-between;align-items:end;gap:24px;text-decoration:none;padding:64px 0;border-top:1px solid var(--color-rule)}
@@ -222,6 +233,7 @@ a.tl{text-decoration:none;color:inherit}a.tl:hover{color:var(--color-accent)}
   <div><p data-en="Upscaler enlarges and sharpens every frame on the GPU and saves the result as a new video file. Audio is kept and nothing is uploaded.">Upscaler, videonun her karesini GPU’da büyütüp keskinleştiriyor ve sonucu yeni bir video dosyası olarak kaydediyor. Sesi koruyor, hiçbir şey internete yüklenmiyor.</p>
   <p class="role" data-en="My role: idea, design and product decisions. The code was built with AI tools.">Rolüm: fikir, tasarım ve ürün kararları. Kod yapay zekâ araçlarıyla geliştirildi.</p></div>
 </div></section>
+
 <section style="padding-top:0"><div class="wrap">
   <div class="head rv"><h2><span data-en="Highlights">Öne çıkanlar</span></h2></div>
   <div class="feats"><div class="rv"><h3 data-en="Three resolutions">Üç çözünürlük</h3><p data-en="1080p, 1440p or 4K, keeping the aspect ratio.">1080p, 1440p ya da 4K; en-boy oranı korunuyor.</p></div><div class="rv"><h3 data-en="Adjustable sharpening">Ayarlanabilir keskinlik</h3><p data-en="Sharpening from soft to strong.">Yumuşaktan güçlüye keskinleştirme.</p></div><div class="rv"><h3 data-en="Before / after">Önce / sonra</h3><p data-en="A comparison slider shows the difference.">Karşılaştırma kaydırıcısıyla farkı görüyorsun.</p></div><div class="rv"><h3 data-en="Three quality presets">Üç kalite</h3><p data-en="Balanced, High and Maximum bitrates.">Dengeli, Yüksek ve Maksimum bit hızı.</p></div></div>

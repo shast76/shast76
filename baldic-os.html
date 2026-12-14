@@ -190,6 +190,17 @@ a.tl{text-decoration:none;color:inherit}a.tl:hover{color:var(--color-accent)}
 .gal figure:hover img{transform:scale(1.04)}
 .gal figcaption{padding:12px 16px;font-size:14px;color:var(--color-muted)}
 .gal.logo figure{background:var(--color-accent);padding:48px;cursor:default}
+.eds{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.ed{display:flex;flex-direction:column;gap:12px;background:var(--color-plate);border-radius:var(--radius);padding:32px;transition:transform .3s var(--ease-out)}
+.ed:hover{transform:translateY(-4px)}
+.ed small{font-size:14px;color:var(--color-accent)}
+.ed h3{font-size:28px;font-weight:400}
+.ed p{color:var(--color-muted);flex:1}
+.ed .plat{font-size:14px;color:var(--color-ink-2)}
+.ed .btn{align-self:flex-start;margin-top:8px}
+.ed .soon{opacity:.55;cursor:default;pointer-events:none}
+.ed.pair{background:linear-gradient(var(--color-plate),var(--color-plate)) padding-box,linear-gradient(135deg,var(--color-accent),transparent 60%) border-box;border:1px solid transparent}
+@media(max-width:900px){.eds{grid-template-columns:minmax(0,1fr)}}
 .note{margin-top:8px;font-size:14px;color:var(--color-muted)}
 .role{margin-top:24px;padding:20px 24px;border-left:3px solid var(--color-accent);background:var(--color-paper-2);color:var(--color-ink-2)}
 .next{display:flex;justify-content:space-between;align-items:end;gap:24px;text-decoration:none;padding:64px 0;border-top:1px solid var(--color-rule)}
@@ -213,7 +224,7 @@ a.tl{text-decoration:none;color:inherit}a.tl:hover{color:var(--color-accent)}
   <h1>Baldic OS</h1>
   <p class="tagline" data-en="My Linux distribution on Debian 13 with its own kernel.">Debian 13 tabanlı, kendi kernel’ı olan Linux dağıtımım.</p>
   <div class="meta"><span data-en="1.2 Frosted released">1.2 Frosted yayında</span><span data-en="Debian 13 (Trixie)">Debian 13 (Trixie)</span><span data-en="Linux">Linux</span></div>
-  <div class="acts"><a class="btn btn--primary" href="https://drive.google.com/file/d/1i2RXeyIXuUZ_0HFdhgpZYL94XsHK-hun/view?usp=sharing" target="_blank" rel="noopener"><span data-en="Download ISO">ISO indir</span></a><a class="btn btn--secondary" href="https://github.com/shast76/Baldic-OS" target="_blank" rel="noopener"><span data-en="Repo">Repo</span></a></div>
+  <div class="acts"><a class="btn btn--primary" href="#surumler" target="_blank" rel="noopener"><span data-en="Download">İndir</span></a><a class="btn btn--secondary" href="https://github.com/shast76/Baldic-OS" target="_blank" rel="noopener"><span data-en="Repo">Repo</span></a></div>
 </div></header>
 <main>
 <section style="padding-top:0"><div class="wrap"><div class="reel vid rv"><img src="https://i.ytimg.com/vi/lzA8SdgjVH0/maxresdefault.jpg" alt="Baldic OS fragmanından bir kare"><button class="btn btn--primary play" data-yt="lzA8SdgjVH0"><span data-en="Play trailer">Fragmanı oynat</span></button></div></div></section>
@@ -222,6 +233,7 @@ a.tl{text-decoration:none;color:inherit}a.tl:hover{color:var(--color-accent)}
   <div><p data-en="Baldic OS combines the stability of Debian 13 with a custom kernel patched for Android apps and a desktop of its own. The goal is to run Linux, Android and Windows apps on one system, from one store.">Baldic OS; Debian 13’ün kararlılığını, Android uygulamaları için yamalanmış özel bir kernel ve kendine ait bir masaüstüyle birleştiriyor. Amacım Linux, Android ve Windows uygulamalarını tek bir sistemde, tek bir mağazadan çalıştırmak.</p>
   <p class="role" data-en="My role: idea, design and product decisions. The code was built with AI tools.">Rolüm: fikir, tasarım ve ürün kararları. Kod yapay zekâ araçlarıyla geliştirildi.</p></div>
 </div></section>
+<section id="surumler" style="padding-top:0"><div class="wrap"><div class="head rv"><h2><span data-en="Editions">Sürümler</span></h2><p data-en="At home or at school? Pick the one that fits.">Evde mi kullanacaksın, okulda mı? Sana uyanı seç.</p></div><div class="eds"><div class="ed rv"><small><span data-en="Home and personal use">Ev ve kişisel kullanım</span></small><h3>Baldic OS 1.2 Frosted</h3><p data-en="The standard edition: the MetroWiz desktop, Baldic Store, Linux and Android apps.">Standart sürüm: MetroWiz masaüstü, Baldic Store, Linux ve Android uygulamaları.</p><span class="plat"><span data-en="ISO file">ISO dosyası</span></span><a class="btn btn--primary" href="https://drive.google.com/file/d/1i2RXeyIXuUZ_0HFdhgpZYL94XsHK-hun/view?usp=sharing" target="_blank" rel="noopener"><span data-en="Download ISO">ISO indir</span></a></div><div class="ed rv pair"><small><span data-en="Schools and classrooms">Okullar ve sınıflar</span></small><h3>Baldic OS Education Edition</h3><p data-en="Baldic OS for school computers, managed remotely with BaldicEDU.">Okul bilgisayarları için Baldic OS. BaldicEDU ile uzaktan yönetilebiliyor.</p><span class="plat"><span data-en="ISO file">ISO dosyası</span></span><span class="btn btn--secondary soon" aria-disabled="true"><span data-en="Coming soon">Çok yakında</span></span></div><div class="ed rv pair"><small><span data-en="Teachers and IT staff">Öğretmenler ve BT sorumluları</span></small><h3>BaldicEDU</h3><p data-en="The app that manages computers running Education Edition.">Education Edition yüklü bilgisayarları yöneten uygulama.</p><span class="plat"><span data-en="Windows">Windows</span></span><a class="btn btn--secondary" href="https://drive.google.com/file/d/1h8-COkKWw-nUvMB7Y9Yz2RPFQPz1Asz-/view?usp=sharing" target="_blank" rel="noopener"><span data-en="Download the app">Uygulamayı indir</span></a></div></div><p class="note" data-en="Education Edition and BaldicEDU work together: one runs on the school computers, the other manages them.">Education Edition ve BaldicEDU birlikte çalışır: biri okul bilgisayarlarına kurulur, diğeriyle onları yönetirsin.</p></div></section>
 <section style="padding-top:0"><div class="wrap">
   <div class="head rv"><h2><span data-en="Highlights">Öne çıkanlar</span></h2></div>
   <div class="feats"><div class="rv"><h3 data-en="Baldic Kernel">Baldic Kernel</h3><p data-en="A kernel patched with BinderFS and Ashmem for Android apps.">BinderFS ve Ashmem destekli, Android uygulamaları için yamalanmış kernel.</p></div><div class="rv"><h3 data-en="MetroWiz desktop">MetroWiz masaüstü</h3><p data-en="Built in Qt6/QML: Metro type, TouchWiz glass and Aero animations.">Qt6/QML ile; Metro tipografisi, TouchWiz camı ve Aero animasyonları.</p></div><div class="rv"><h3 data-en="baldic-cored">baldic-cored</h3><p data-en="A daemon that manages the Android and Windows (Proton/Wine) runtimes.">Android ve Windows (Proton/Wine) çalışma ortamlarını yöneten servis.</p></div><div class="rv"><h3 data-en="One store">Tek mağaza</h3><p data-en="Linux packages, Android APKs and Windows software in one place.">Linux paketleri, Android APK’ları ve Windows programları bir arada.</p></div></div>
